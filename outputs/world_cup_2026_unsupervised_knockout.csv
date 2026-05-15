@@ -1,0 +1,33 @@
+match_num,round,slot1,slot2,date,venue,home_team,away_team,predicted_outcome,winner,loser,confidence,strength_diff
+73,Round of 32,2A,2B,2026-06-28,,Czechia,Canada,Away Win,Canada,Czechia,0.5463940002098289,-0.18611134823728115
+74,Round of 32,1E,3A/B/C/D/F,2026-06-29,,Cote d'Ivoire,United States,Home Win,Cote d'Ivoire,United States,0.7174946700971688,0.9320681018489894
+75,Round of 32,1F,2C,2026-06-29,,Netherlands,Brazil,Home Win,Netherlands,Brazil,0.895824761577537,2.1516703492719955
+76,Round of 32,1C,2F,2026-06-29,,Morocco,Japan,Home Win,Morocco,Japan,0.7157190934152571,0.9233249053384331
+77,Round of 32,1I,3C/D/F/G/H,2026-06-30,,France,Iran,Home Win,France,Iran,0.8954785489027495,2.1479659428927254
+78,Round of 32,2E,2I,2026-06-30,,Germany,Norway,Away Win,Norway,Germany,0.7550784909574062,-1.1258839174182138
+79,Round of 32,1A,3C/E/F/H/I,2026-06-30,,South Korea,Ecuador,Home Win,South Korea,Ecuador,0.5658950299396,0.2651222301787408
+80,Round of 32,1L,3E/H/I/J/K,2026-07-01,,England,Austria,Home Win,England,Austria,0.7160068347105419,0.9247395406107719
+81,Round of 32,1D,3B/E/F/I/J,2026-07-01,,Turkey,Senegal,Away Win,Senegal,Turkey,0.5737860740466034,-0.29731523973163076
+82,Round of 32,1G,3A/E/H/I/J,2026-07-01,,Belgium,Bosnia & Herzegovina,Home Win,Belgium,Bosnia & Herzegovina,0.9364533250126826,2.6903250057664785
+83,Round of 32,2K,2L,2026-07-02,,Colombia,Croatia,Away Win,Croatia,Colombia,0.6611789449816489,-0.6685524150846032
+84,Round of 32,1H,2J,2026-07-02,,Spain,Algeria,Home Win,Spain,Algeria,0.7526108715590581,1.1125858076430566
+85,Round of 32,1B,3E/F/G/I/J,2026-07-02,,Switzerland,Uzbekistan,Home Win,Switzerland,Uzbekistan,0.7303251958793545,0.996273104847949
+86,Round of 32,1J,2H,2026-07-03,,Argentina,Uruguay,Home Win,Argentina,Uruguay,0.8898420642038661,2.0891288750175456
+87,Round of 32,1K,3D/E/I/J/L,2026-07-03,,Portugal,Scotland,Home Win,Portugal,Scotland,0.9130297196920767,2.351201977116169
+88,Round of 32,2D,2G,2026-07-03,,Australia,Egypt,Home Win,Australia,Egypt,0.5493489497122359,0.19804053366537833
+89,Round of 16,W74,W77,2026-07-04,,Cote d'Ivoire,France,Away Win,France,Cote d'Ivoire,0.7516036503196756,-1.1071834696368494
+90,Round of 16,W73,W75,2026-07-04,,Canada,Netherlands,Away Win,Netherlands,Canada,0.8731539639769594,-1.9291378660021237
+91,Round of 16,W76,W78,2026-07-05,,Morocco,Norway,Away Win,Norway,Morocco,0.5343801022480427,-0.13773775648631403
+92,Round of 16,W79,W80,2026-07-05,,South Korea,England,Away Win,England,South Korea,0.8121807099503792,-1.4642425871828348
+93,Round of 16,W83,W84,2026-07-06,,Croatia,Spain,Away Win,Spain,Croatia,0.643968309512465,-0.5926297709484265
+94,Round of 16,W81,W82,2026-07-06,,Senegal,Belgium,Away Win,Belgium,Senegal,0.7460505748088004,-1.0776582587833206
+95,Round of 16,W86,W88,2026-07-07,,Argentina,Australia,Home Win,Argentina,Australia,0.862228616116252,1.833924778521662
+96,Round of 16,W85,W87,2026-07-07,,Switzerland,Portugal,Away Win,Portugal,Switzerland,0.5214345693513784,-0.08579085760849292
+97,Quarter-final,W89,W90,2026-07-09,,France,Netherlands,Away Win,Netherlands,France,0.536140403973419,-0.14481416281517223
+98,Quarter-final,W93,W94,2026-07-10,,Spain,Belgium,Home Win,Spain,Belgium,0.5733851491587437,0.295676035965446
+99,Quarter-final,W91,W92,2026-07-11,,Norway,England,Away Win,England,Norway,0.5275684051792088,-0.11038557142045491
+100,Quarter-final,W95,W96,2026-07-11,,Argentina,Portugal,Home Win,Argentina,Portugal,0.6440377112817666,0.5929324876066175
+101,Semi-final,W97,W98,2026-07-14,,Netherlands,Spain,Away Win,Spain,Netherlands,0.5716015573047171,-0.2883884671160022
+102,Semi-final,W99,W100,2026-07-15,,England,Argentina,Away Win,Argentina,England,0.5381280065644154,-0.1528086800730879
+103,Final,W101,W102,2026-07-19,,Spain,Argentina,Home Win,Spain,Argentina,0.5830386580381145,0.3352599805913501
+104,Match for third place,L101,L102,2026-07-18,,Netherlands,England,Home Win,Netherlands,England,0.5497548386547603,0.1996801935484358
